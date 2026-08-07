@@ -5,6 +5,7 @@
 ![LeetCode 3348 Solution](img/Screenshot%202026-08-07%20171755.png)
 
 > One of the hardest tasks I've encountered on LeetCode. AI will not be able to replace us
+AI models struggle with 3348 because edge cases like zero-handling, factor mixing ($2 \cdot 3 = 6$ vs $2^3 = 8$), and length expansion require deep multi-step spatial reasoning.
 
  The task looks simple at first, but it is much more complicated than it appears.
 
@@ -19,12 +20,6 @@ The problem seems to only require understanding the prime factorization of `t` a
 * Avoiding unnecessary calculations.
 * Avoiding recursion-related performance problems.
 * Handling difficult edge cases without making the implementation unnecessarily complicated.
-
-In my case, creating the logic was very time-consuming. A single mistake could completely break the solution.
-
-Personally, I don't want to solve this kind of problem again.
-
-But here we go.
 
 ---
 
@@ -272,9 +267,9 @@ class Solution:
         return prefix + min_num
 
 
-    # ------------------------------------------------------------
+   
     # AddMin
-    # ------------------------------------------------------------
+    
 
     def AddMin(self, start, factors, num):
 
@@ -364,9 +359,9 @@ class Solution:
             return False
 
 
-    # ------------------------------------------------------------
+
     # Factor t
-    # ------------------------------------------------------------
+   
 
     def GetFactors(self, n):
 
@@ -394,9 +389,9 @@ class Solution:
         return p2, p3, p5, p7, n
 
 
-    # ------------------------------------------------------------
+   
     # Minimum number of digits required
-    # ------------------------------------------------------------
+    
 
     def MinLength(self, p2, p3, p5, p7):
 
@@ -433,9 +428,9 @@ class Solution:
         )
 
 
-    # ------------------------------------------------------------
+  
     # Get smallest number whose digit product has the factors
-    # ------------------------------------------------------------
+    
 
     def GetMin(self, p2, p3, p5, p7):
 
@@ -472,9 +467,9 @@ class Solution:
         )
 
 
-    # ------------------------------------------------------------
+ 
     # Compare two numeric strings
-    # ------------------------------------------------------------
+   
 
     def Compare(self, a, b):
 
@@ -536,7 +531,7 @@ t = 2^a × 3^b × 5^c × 7^d
 
 The difficult part was turning those factors into the **smallest possible zero-free number greater than or equal to `num`** while keeping the implementation efficient enough for LeetCode's constraints.
 
-I spent around **one month** working on this problem, experimenting with different approaches, encountering wrong answers and TLEs, and simplifying the logic until I reached this solution.
+ experimenting with different approaches, encountering wrong answers and TLEs, and simplifying the logic until I reached this solution.
 
 It was frustrating, but finally seeing the solution accepted was worth it.
 
