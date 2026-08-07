@@ -2,6 +2,8 @@
 
 **Solution for Sadek1Amine | Python 3 | 100% | Recursive Backtracking**
 
+![LeetCode 3348 Solution](img/Screenshot%202026-08-07%20171755.png)
+
 > One of the hardest tasks I've encountered on LeetCode. AI will not be able to replace us
 
  The task looks simple at first, but it is much more complicated than it appears.
